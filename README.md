@@ -4,11 +4,6 @@
 
 <br/>
 <br/>
-
-### コードだけが、語る
-
-<sub><i>everything else is noise.</i></sub>
-
 <br/>
 
 </div>
